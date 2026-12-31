@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111310" />
+    <meta
+      name="description"
+      content="Get in touch about a project, collaboration, or just to say hello."
+    />
+    <title>Contact — My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Portfolio home">
+        <span class="wordmark-mark" aria-hidden="true">✳</span>
+        <span>my portfolio</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#work">Work <span class="nav-count">01</span></a>
+        <a href="index.html#about">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="header-cta" href="mailto:ethon.marks@gmail.com">Send an email <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top" class="contact-page">
+      <section class="contact-hero" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="status-dot"></span> YOUR NEXT GOOD CONVERSATION</p>
+          <h1 id="contact-title">Let's make<br />something <span>good.</span></h1>
+          <p class="contact-intro">Have a project in mind, a question, or just want to say hello? My inbox is open.</p>
+        </div>
+        <div class="contact-art" aria-hidden="true">
+          <div class="contact-art-orbit orbit-a"></div>
+          <div class="contact-art-orbit orbit-b"></div>
+          <div class="contact-art-disc"><span>✳</span></div>
+          <div class="contact-art-note note-one">IDEAS WELCOME</div>
+          <div class="contact-art-note note-two">SAY HELLO ↗</div>
+        </div>
+      </section>
+
+      <section class="contact-options" aria-label="Contact details">
+        <a class="contact-card email-card" href="mailto:ethon.marks@gmail.com">
+          <span class="contact-card-index">01 / EMAIL</span>
+          <span class="contact-card-icon" aria-hidden="true">↗</span>
+          <span class="contact-card-label">Drop me a line</span>
+          <span class="contact-card-value">ethon.marks@gmail.com</span>
+          <span class="contact-card-hint">Opens your email app</span>
+        </a>
+        <a class="contact-card phone-card" href="tel:+5926698150">
+          <span class="contact-card-index">02 / PHONE</span>
+          <span class="contact-card-icon" aria-hidden="true">⌕</span>
+          <span class="contact-card-label">Give me a call</span>
+          <span class="contact-card-value">GY 6698150</span>
+          <span class="contact-card-hint">Tap to call</span>
+        </a>
+      </section>
+
+      <div class="contact-back">
+        <a class="back-link" href="index.html">← Back to selected work</a>
+        <span class="contact-signoff">Looking forward to hearing from you <span>✳</span></span>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> My Portfolio</span>
+      <span>DESIGNED & BUILT WITH CARE <span class="footer-heart">♥</span></span>
+    </footer>
+  </body>
+</html>
