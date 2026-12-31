@@ -27,6 +27,9 @@ if (inquiryForm instanceof HTMLFormElement) {
       contactValueLabel.textContent = isWhatsApp
         ? "Your WhatsApp number (include country code)"
         : "Your email address";
+      formStatus.textContent = isWhatsApp
+        ? "Your inquiry will open in WhatsApp addressed to GY 6698150. Review it and press send."
+        : "Your inquiry will open in your email app addressed to ethon.marks@gmail.com. Review it and press send.";
     });
 
     inquiryForm.addEventListener("submit", (event) => {
@@ -43,8 +46,13 @@ if (inquiryForm instanceof HTMLFormElement) {
         `Name: ${name}\nPreferred contact: ${method}\nContact: ${replyContact}\n\nProject details:\n${message}`,
       );
 
-      formStatus.textContent = "Opening your email app with your inquiry ready to send…";
-      window.location.href = `mailto:ethon.marks@gmail.com?subject=${subject}&body=${body}`;
+      if (method === "whatsapp") {
+        formStatus.textContent = "Opening WhatsApp with your inquiry ready to send…";
+        window.location.href = `https://wa.me/5926698150?text=${body}`;
+      } else {
+        formStatus.textContent = "Opening your email app with your inquiry ready to send…";
+        window.location.href = `mailto:ethon.marks@gmail.com?subject=${subject}&body=${body}`;
+      }
     });
   }
 }
