@@ -65,6 +65,41 @@
         </a>
       </section>
 
+      <section class="inquiry-section" aria-labelledby="inquiry-title">
+        <div class="inquiry-heading">
+          <p class="eyebrow">HAVE SOMETHING IN MIND? <span class="heading-rule"></span></p>
+          <h2 id="inquiry-title">Tell me what you're thinking<span class="heading-period">.</span></h2>
+          <p>Share a few details and the best way to reach you.</p>
+        </div>
+        <form class="inquiry-form" id="project-inquiry">
+          <label class="form-field">
+            <span>Your name <span class="optional-label">OPTIONAL</span></span>
+            <input type="text" name="name" autocomplete="name" placeholder="What should I call you?" />
+          </label>
+          <div class="form-contact-row">
+            <label class="form-field">
+              <span>Preferred contact method</span>
+              <select id="contact-method" name="contactMethod">
+                <option value="email">Email</option>
+                <option value="whatsapp">WhatsApp</option>
+              </select>
+            </label>
+            <label class="form-field">
+              <span id="contact-value-label">Your email address</span>
+              <input id="contact-value" type="email" name="contactValue" autocomplete="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <label class="form-field">
+            <span>What would you like to make?</span>
+            <textarea name="message" rows="5" placeholder="Tell me a little about your idea, project, or question..." required></textarea>
+          </label>
+          <div class="form-submit-row">
+            <button class="form-submit" type="submit">Send your inquiry <span aria-hidden="true">↗</span></button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite">This will open your email app with your message ready to send.</p>
+          </div>
+        </form>
+      </section>
+
       <div class="contact-back">
         <a class="back-link" href="index.html">← Back to selected work</a>
         <span class="contact-signoff">Looking forward to hearing from you <span>✳</span></span>
