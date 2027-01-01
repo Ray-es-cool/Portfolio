@@ -286,3 +286,25 @@ h3 { margin: 10px 0 8px; font: 600 24px var(--display); letter-spacing: -.06em; 
 .project-visual:hover .signal-screen { border-color: #263328; }
 @media (max-width: 760px) { .signal-visual { min-height: 350px; } .signal-screen { width: 100%; height: 300px; } }
 @media (max-width: 520px) { .signal-visual { min-height: 300px; } .signal-screen { width: 112%; height: 269px; margin-left: -6%; transform: scale(.92); transform-origin: top center; } .signal-copy strong { font-size: 30px; } }
+.training-card { margin-top: 24px; }
+.training-visual { min-height: 410px; background: #080b09; }
+.training-screen { position: relative; width: min(720px, 84%); height: 336px; margin: 27px auto 0; overflow: hidden; border: 5px solid #171b18; border-bottom: 0; border-radius: 9px 9px 0 0; background: radial-gradient(circle at 50% 55%, #37443b 0, #171c19 48%, #090b0a 100%); box-shadow: 0 22px 48px #0009; }
+.training-grid { position: absolute; inset: 58% -20% -20%; background-image: linear-gradient(#d7c7a51a 1px, transparent 1px), linear-gradient(90deg, #d7c7a51a 1px, transparent 1px); background-size: 28px 28px; transform: perspective(170px) rotateX(55deg); transform-origin: top; }
+.training-hud { position: absolute; z-index: 3; right: 5%; top: 7%; display: flex; gap: 18px; color: #bdc4bc; font: 6px var(--mono); }
+.training-hud div { display: flex; flex-direction: column; align-items: end; }
+.training-hud strong { margin-top: 3px; color: #f4f2e8; font-size: 13px; }
+.training-title { position: absolute; z-index: 3; left: 7%; top: 11%; display: flex; flex-direction: column; }
+.training-title strong { color: #f2f0e6; font: 800 clamp(28px, 4vw, 44px)/.9 var(--display); letter-spacing: -.06em; }
+.training-title span { margin-top: 8px; color: #aab6a8; font: 7px var(--mono); letter-spacing: .12em; }
+.training-target { position: absolute; z-index: 3; width: 42px; height: 42px; display: grid; place-items: center; border: 3px solid #dce8dc; border-radius: 50%; background: #8b3030; box-shadow: 0 7px 12px #0007; }
+.training-target::before, .training-target::after { content: ""; position: absolute; width: 2px; height: 58px; background: #dce8dc55; }
+.training-target::before { transform: rotate(90deg); }
+.training-target i { width: 10px; height: 10px; border-radius: 50%; background: #f2efe3; }
+.target-one { left: 22%; bottom: 25%; }
+.target-two { right: 20%; bottom: 34%; transform: scale(.72); }
+.target-three { right: 38%; top: 27%; transform: scale(.58); }
+.training-crosshair { position: absolute; z-index: 4; left: 50%; top: 52%; color: #edf5ec; font: 28px var(--mono); transform: translate(-50%, -50%); text-shadow: 0 0 8px #fff8; }
+.training-controls { position: absolute; z-index: 3; left: 4%; bottom: 5%; display: flex; gap: 11px; color: #9ca99d; font: 6px var(--mono); }
+.project-visual:hover .training-screen { border-color: #263328; }
+@media (max-width: 760px) { .training-visual { min-height: 350px; } .training-screen { width: 100%; height: 300px; } }
+@media (max-width: 520px) { .training-visual { min-height: 300px; } .training-screen { width: 112%; height: 269px; margin-left: -6%; transform: scale(.92); transform-origin: top center; } .training-title strong { font-size: 30px; } .training-hud { gap: 8px; } .training-controls { gap: 5px; font-size: 5px; } }
